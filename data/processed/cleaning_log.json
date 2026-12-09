@@ -1,0 +1,23 @@
+{
+  "raw_rows": 70000,
+  "age_unit_note": "原始 age 单位为天，已按 365.25 天/年换算为岁",
+  "cleaned_rows": 68513,
+  "dropped_rows": 1487,
+  "drop_reasons": {
+    "血压异常（区间越界或舒张压≥收缩压）": 1407,
+    "身高/体重越界": 56,
+    "完全重复记录": 24
+  },
+  "target_distribution": {
+    "0": 34588,
+    "1": 33925
+  },
+  "derived_features": [
+    "bmi",
+    "pulse_pressure",
+    "map",
+    "bp_category",
+    "bmi_level",
+    "age_group"
+  ]
+}

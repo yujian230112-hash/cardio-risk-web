@@ -1,0 +1,288 @@
+{
+  "chi_square": [
+    {
+      "feature": "cholesterol",
+      "chi2": 3357.861,
+      "p_value": 0.0,
+      "cramers_v": 0.2214,
+      "group_prevalence": {
+        "1": 0.4358,
+        "2": 0.5968,
+        "3": 0.7627
+      }
+    },
+    {
+      "feature": "gluc",
+      "chi2": 578.048,
+      "p_value": 3.0092254829142355e-126,
+      "cramers_v": 0.0919,
+      "group_prevalence": {
+        "1": 0.476,
+        "2": 0.589,
+        "3": 0.618
+      }
+    },
+    {
+      "feature": "active",
+      "chi2": 98.693,
+      "p_value": 2.948278004968903e-23,
+      "cramers_v": 0.038,
+      "group_prevalence": {
+        "0": 0.5335,
+        "1": 0.4858
+      }
+    },
+    {
+      "feature": "smoke",
+      "chi2": 17.905,
+      "p_value": 2.3215000815476773e-05,
+      "cramers_v": 0.0162,
+      "group_prevalence": {
+        "0": 0.4977,
+        "1": 0.4691
+      }
+    },
+    {
+      "feature": "alco",
+      "chi2": 4.857,
+      "p_value": 0.027532468538392047,
+      "cramers_v": 0.0084,
+      "group_prevalence": {
+        "0": 0.4962,
+        "1": 0.4774
+      }
+    },
+    {
+      "feature": "gender",
+      "chi2": 3.29,
+      "p_value": 0.06969568761231988,
+      "cramers_v": 0.0069,
+      "group_prevalence": {
+        "1": 0.4926,
+        "2": 0.4999
+      }
+    }
+  ],
+  "mannwhitney": [
+    {
+      "feature": "age_years",
+      "median_0": 52.0,
+      "median_1": 56.0,
+      "u_statistic": 426693045.0,
+      "p_value": 0.0
+    },
+    {
+      "feature": "weight",
+      "median_0": 70.0,
+      "median_1": 75.0,
+      "u_statistic": 464727126.0,
+      "p_value": 0.0
+    },
+    {
+      "feature": "ap_hi",
+      "median_0": 120.0,
+      "median_1": 130.0,
+      "u_statistic": 292122095.5,
+      "p_value": 0.0
+    },
+    {
+      "feature": "ap_lo",
+      "median_0": 80.0,
+      "median_1": 80.0,
+      "u_statistic": 363235696.5,
+      "p_value": 0.0
+    },
+    {
+      "feature": "bmi",
+      "median_0": 25.476,
+      "median_1": 27.435,
+      "u_statistic": 453268116.5,
+      "p_value": 0.0
+    },
+    {
+      "feature": "pulse_pressure",
+      "median_0": 40.0,
+      "median_1": 50.0,
+      "u_statistic": 361606186.0,
+      "p_value": 0.0
+    },
+    {
+      "feature": "map",
+      "median_0": 93.333,
+      "median_1": 100.0,
+      "u_statistic": 300282417.0,
+      "p_value": 0.0
+    },
+    {
+      "feature": "height",
+      "median_0": 165.0,
+      "median_1": 165.0,
+      "u_statistic": 595404033.0,
+      "p_value": 0.0007599902173949836
+    }
+  ],
+  "prevalence": {
+    "bp_category": [
+      {
+        "group": "1 级高血压",
+        "n": 16691,
+        "cases": 12564,
+        "prevalence": 0.7527,
+        "ci_low": 0.7461,
+        "ci_high": 0.7592
+      },
+      {
+        "group": "2 级高血压",
+        "n": 5571,
+        "cases": 4695,
+        "prevalence": 0.8428,
+        "ci_low": 0.833,
+        "ci_high": 0.8521
+      },
+      {
+        "group": "3 级高血压",
+        "n": 1259,
+        "cases": 1089,
+        "prevalence": 0.865,
+        "ci_low": 0.845,
+        "ci_high": 0.8827
+      },
+      {
+        "group": "正常血压",
+        "n": 9468,
+        "cases": 2102,
+        "prevalence": 0.222,
+        "ci_low": 0.2138,
+        "ci_high": 0.2305
+      },
+      {
+        "group": "正常高值",
+        "n": 35524,
+        "cases": 13475,
+        "prevalence": 0.3793,
+        "ci_low": 0.3743,
+        "ci_high": 0.3844
+      }
+    ],
+    "bmi_level": [
+      {
+        "group": "偏瘦",
+        "n": 631,
+        "cases": 172,
+        "prevalence": 0.2726,
+        "ci_low": 0.2393,
+        "ci_high": 0.3086
+      },
+      {
+        "group": "正常",
+        "n": 17881,
+        "cases": 6835,
+        "prevalence": 0.3822,
+        "ci_low": 0.3752,
+        "ci_high": 0.3894
+      },
+      {
+        "group": "肥胖",
+        "n": 25688,
+        "cases": 15432,
+        "prevalence": 0.6007,
+        "ci_low": 0.5947,
+        "ci_high": 0.6067
+      },
+      {
+        "group": "超重",
+        "n": 24313,
+        "cases": 11486,
+        "prevalence": 0.4724,
+        "ci_low": 0.4662,
+        "ci_high": 0.4787
+      }
+    ],
+    "age_group": [
+      {
+        "group": "40 岁以下",
+        "n": 465,
+        "cases": 100,
+        "prevalence": 0.2151,
+        "ci_low": 0.1801,
+        "ci_high": 0.2547
+      },
+      {
+        "group": "40-49 岁",
+        "n": 18030,
+        "cases": 6510,
+        "prevalence": 0.3611,
+        "ci_low": 0.3541,
+        "ci_high": 0.3681
+      },
+      {
+        "group": "50-59 岁",
+        "n": 34620,
+        "cases": 17187,
+        "prevalence": 0.4964,
+        "ci_low": 0.4912,
+        "ci_high": 0.5017
+      },
+      {
+        "group": "60 岁及以上",
+        "n": 15398,
+        "cases": 10128,
+        "prevalence": 0.6577,
+        "ci_low": 0.6502,
+        "ci_high": 0.6652
+      }
+    ],
+    "cholesterol": [
+      {
+        "group": "1",
+        "n": 51371,
+        "cases": 22390,
+        "prevalence": 0.4358,
+        "ci_low": 0.4316,
+        "ci_high": 0.4401
+      },
+      {
+        "group": "2",
+        "n": 9279,
+        "cases": 5538,
+        "prevalence": 0.5968,
+        "ci_low": 0.5868,
+        "ci_high": 0.6068
+      },
+      {
+        "group": "3",
+        "n": 7863,
+        "cases": 5997,
+        "prevalence": 0.7627,
+        "ci_low": 0.7532,
+        "ci_high": 0.772
+      }
+    ],
+    "gluc": [
+      {
+        "group": "1",
+        "n": 58245,
+        "cases": 27726,
+        "prevalence": 0.476,
+        "ci_low": 0.472,
+        "ci_high": 0.4801
+      },
+      {
+        "group": "2",
+        "n": 5056,
+        "cases": 2978,
+        "prevalence": 0.589,
+        "ci_low": 0.5754,
+        "ci_high": 0.6025
+      },
+      {
+        "group": "3",
+        "n": 5212,
+        "cases": 3221,
+        "prevalence": 0.618,
+        "ci_low": 0.6047,
+        "ci_high": 0.6311
+      }
+    ]
+  }
+}
