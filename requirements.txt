@@ -1,0 +1,22 @@
+# requirements.txt —— 项目运行所需 Python 依赖（Python 3.12 环境）
+# 安装命令（在项目根目录打开终端）：
+#   python -m pip install -r requirements.txt
+
+pandas==3.0.2            # 表格数据处理
+numpy==2.4.6             # 数值计算
+scipy==1.17.1            # 统计显著性检验（卡方、Mann-Whitney U）
+scikit-learn==1.8.0      # 基线模型、交叉验证、概率校准、评估指标
+lightgbm==4.7.0          # 主模型：梯度提升树
+xgboost==3.4.1           # 对照模型之一
+shap==0.54.1             # 模型可解释性归因
+plotly==7.2.0            # 交互式可视化图表
+matplotlib==3.10.9        # 静态图（SHAP 图依赖）
+seaborn==0.13.2          # 统计绘图辅助
+jieba==0.42.1            # 中文分词（BM25 检索前置、词云分词）
+rank-bm25==0.2.2         # 本地 BM25 关键词检索
+pyarrow==26.0.1          # parquet 格式读写
+requests==2.34.2         # 调用校园大模型 API
+joblib==1.5.3            # 模型对象序列化保存
+streamlit==1.67.0        # 可视化系统前端框架
+pyecharts==2.1.0         # ECharts 高级图（3D 散点、旭日图）
+simplejson==4.3.0        # Pyecharts 运行时依赖

@@ -1,0 +1,8 @@
+# 密钥与本地运行产物不纳入版本管理
+.env
+data/llm_cache/
+models/*.pkl
+data/processed/*.parquet
+__pycache__/
+*.pyc
+.venv/
